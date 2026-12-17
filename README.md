@@ -4,6 +4,8 @@ This repo lists the articles which I publish about cloud, data engineering and m
 
 | Article | Date |
 |---------|------|
+| [From "Which Role?" to "Which Workload?": AWS IAM for Agents](https://www.linkedin.com/feed/update/urn:li:activity:7538992593074950146/) | 2026-12-16 |
+| [AWS Adoption on DuckDB: Cloud Platform and Data Engineering Perspective](https://www.linkedin.com/feed/update/urn:li:activity:7536730304619749378/) | 2026-12-10 |
 | [**`deriva`**: Streaming Materialization in a Computation-Addressed Store](https://mehmet-ylcnky.github.io/Deriva/streaming-materialization/) | 2026-06-25 |
 | [**`deriva`**: Robust Materialization in a Computation-Addressed Store](https://mehmet-ylcnky.github.io/Deriva/robust-materialization/) | 2026-06-25 |
 | [**`deriva`**: Computation-Addressed Distributed File System](https://mehmet-ylcnky.github.io/Deriva/computation-addressed-storage/) | 2026-06-25 |
